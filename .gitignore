@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+bin/
+
+# Environment & secrets — TUYỆT ĐỐI KHÔNG COMMIT
+.env
+.env.*
+!.env.example
+credentials.json
+credentials*.json
+app-session.json
+*.bak
+*.bak-*
+*.truoc-*
+
+# Runtime data (giữ lại thư mục trống data/.gitkeep)
+data/*
+!data/.gitkeep
+tmp/
+
+# Excel / JSONL / Archive phát sinh
+*.xlsx
+!templates/order-template.xlsx
+*.jsonl
+*.zip
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
